@@ -1,6 +1,4 @@
 
-Class ClosureIteratorIterator.
-
 An extended IteratorIterator that applies a closure transformation
 to each element during iteration.
 

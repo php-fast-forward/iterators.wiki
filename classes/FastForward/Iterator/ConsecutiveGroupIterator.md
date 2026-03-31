@@ -1,6 +1,4 @@
 
-Class ConsecutiveGroupIterator.
-
 Groups elements dynamically based on a user-defined condition.
 
 This iterator chunks elements from a traversable source, creating groups where

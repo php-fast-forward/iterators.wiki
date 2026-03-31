@@ -1,6 +1,4 @@
 
-Class UniqueIteratorIterator.
-
 Filters duplicate values from an iterator, ensuring uniqueness.
 
 This iterator allows traversing an iterable while maintaining a record of seen values,

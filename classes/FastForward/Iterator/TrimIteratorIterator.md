@@ -1,6 +1,4 @@
 
-Class TrimIteratorIterator.
-
 An iterator that trims each value within a `Traversable`.
 
 This class extends `ClosureIteratorIterator` and applies `trim()`
