@@ -31,7 +31,7 @@ without advancing the iteration. |
 | [`RangeIterator`](./classes/FastForward/Iterator/RangeIterator)                                         |                                                                                                                                  |
 | [`RepeatableIteratorIterator`](./classes/FastForward/Iterator/RepeatableIteratorIterator)               | An iterator that enables repeated iteration over a finite subset of an infinite iterator.                                        |
 | [`SlidingWindowIteratorIterator`](./classes/FastForward/Iterator/SlidingWindowIteratorIterator)         | Provides a sliding window over an iterator with sequential keys.                                                                 |
-| [`TrimIteratorIterator`](./classes/FastForward/Iterator/TrimIteratorIterator)                           | An iterator that trims each value within a `Traversable`.                                                                        |
+| [`TrimIteratorIterator`](./classes/FastForward/Iterator/TrimIteratorIterator)                           | An iterator that trims each value within a `iterable`.                                                                           |
 | [`UniqueIteratorIterator`](./classes/FastForward/Iterator/UniqueIteratorIterator)                       | Filters duplicate values from an iterator, ensuring uniqueness.                                                                  |
 | [`ZipIteratorIterator`](./classes/FastForward/Iterator/ZipIteratorIterator)                             | Combines multiple iterators into a single iterator, returning arrays of grouped values.                                          |
 
