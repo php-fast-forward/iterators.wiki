@@ -28,7 +28,7 @@ to each element during iteration.                             |
 is treated as a standard \Iterator.               |
 | [`LookaheadIterator`](./classes/FastForward/Iterator/LookaheadIterator)                                 | An iterator that allows peeking at the next value(s) and stepping back to the previous value(s)
 without advancing the iteration. |
-| [`RangeIterator`](./classes/FastForward/Iterator/RangeIterator)                                         |                                                                                                                                  |
+| [`RangeIterator`](./classes/FastForward/Iterator/RangeIterator)                                         | An iterator that behaves like PHP's `range()` function.                                                                          |
 | [`RepeatableIteratorIterator`](./classes/FastForward/Iterator/RepeatableIteratorIterator)               | An iterator that enables repeated iteration over a finite subset of an infinite iterator.                                        |
 | [`SlidingWindowIteratorIterator`](./classes/FastForward/Iterator/SlidingWindowIteratorIterator)         | Provides a sliding window over an iterator with sequential keys.                                                                 |
 | [`TrimIteratorIterator`](./classes/FastForward/Iterator/TrimIteratorIterator)                           | An iterator that trims each value within a `iterable`.                                                                           |
