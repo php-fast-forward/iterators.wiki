@@ -100,17 +100,20 @@ true if the current position is valid, false otherwise
 
 ### count
 
-Counts the number of elements in the iterable.
+Counts the number of elements available in the iterator.
 
 ```php
 public count(): int
 ```
 
-If the inner iterator implements Countable, it uses that. Otherwise, it
-counts the elements by iterating through them.
+This method MUST count the elements by iterating over a clone of the
+current iterator instance so that the active iterator state of the
+original object is not modified during the counting process. Concrete
+implementations SHOULD therefore remain safely cloneable whenever this
+behavior is expected to be used.
 
 **Return Value:**
 
-the number of elements in the iterable
+the total number of elements exposed by the iterator
 
 ***
