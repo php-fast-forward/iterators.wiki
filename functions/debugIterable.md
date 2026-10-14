@@ -10,7 +10,7 @@ uses the class name of the iterable object.
 ***
 
 * Full name: `debugIterable`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 
