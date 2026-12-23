@@ -113,4 +113,9 @@ public count(): int
 
 the number of elements in the range
 
+**Throws:**
+
+when the count cannot fit in a PHP integer
+- [`OverflowException`](../../OverflowException)
+
 ***
